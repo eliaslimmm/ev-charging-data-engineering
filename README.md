@@ -101,6 +101,8 @@ A lower number of charging points does not necessarily indicate insufficient inf
 
 ### 3. Distribution of EV Charging Points by Power Rating
 
+![Distribution of EV Charging Points by Power Rating](images/analysis-power-rating.png)
+
 **Key Finding:**
 
 The majority of charging points have lower rated power outputs, particularly:
